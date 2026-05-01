@@ -1,0 +1,5 @@
+# This project is designed to run with the Python standard library (no required deps).
+# To use real providers, install one or more of:
+#   pip install openai
+#   pip install anthropic
+#   pip install huggingface_hub
